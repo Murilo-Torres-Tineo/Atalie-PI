@@ -187,7 +187,7 @@
                 src="https://res.cloudinary.com/dpfxm4tb/video/upload/v1787179783/Animated_brand_logo_reveal_202608181915.mp4"
                 type="video/mp4">
 
-            Seu navegador não suporta vídeo HTML5.
+            Seu navegador não suporta vídeo.
 
         </video>
 

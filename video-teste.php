@@ -26,7 +26,7 @@
 
             <source src="" type="video/mp4">
 
-            Seu navegador não suporta vídeo HTML5.
+            Seu navegador não suporta vídeo.
 
         </video>
 

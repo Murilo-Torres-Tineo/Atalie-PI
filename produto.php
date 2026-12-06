@@ -58,9 +58,9 @@
 
                     <section>
 
-                        <div class="cards">
+                        <div class="produto-cards">
 
-                            <div class="card">
+                            <div class="produto-card">
 
                                 <img src="https://imglink.cc/cdn/ETvs1ROM7H.jpg" alt="Agenda Personalizada"
                                     width="100%">
@@ -76,7 +76,7 @@
 
                             </div>
 
-                            <div class="card">
+                            <div class="produto-card">
 
                                 <img src="https://imglink.cc/cdn/Ng81HgTB0t.jpg" alt="Caderno Personalizado"
                                     width="100%">
@@ -91,7 +91,7 @@
 
                             </div>
 
-                            <div class="card">
+                            <div class="produto-card">
 
                                 <img src="https://imglink.cc/cdn/H7eJQHuhPZ.jpg" alt="Cartão de Visita" width="100%">
 
@@ -106,7 +106,7 @@
 
                             </div>
 
-                            <div class="card">
+                            <div class="produto-card">
 
                                 <img src="https://imglink.cc/cdn/UJJRasBiXv.jpg" alt="Tags Personalizadas" width="100%">
 
@@ -121,7 +121,7 @@
 
                             </div>
 
-                            <div class="card">
+                            <div class="produto-card">
 
                                 <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos" width="100%">
 

@@ -1,46 +1,26 @@
 const videoStage = document.getElementById("videoStage");
 const loginVideo = document.getElementById("loginVideo");
 
-const mostrarVideo = localStorage.getItem("mostrarVideo");
+if (videoStage && loginVideo) {
 
-console.log("mostrarVideo:", mostrarVideo);
+    videoStage.classList.remove("hidden");
 
-if (mostrarVideo === "true") {
+    loginVideo.currentTime = 0;
 
-localStorage.removeItem("mostrarVideo");
+    loginVideo.play()
+        .then(function () {
+            console.log("Vídeo iniciado!");
+        })
+        .catch(function (erro) {
+            console.error("Erro ao reproduzir vídeo:", erro);
+        });
 
-videoStage.classList.remove("hidden");
+    loginVideo.addEventListener("ended", function () {
+        videoStage.classList.add("hidden");
+    });
 
-loginVideo.currentTime = 0;
-
-loginVideo.play()
-.then(function () {
-
-console.log("Vídeo iniciado com sucesso.");
-
-})
-.catch(function (erro) {
-
-console.error("Erro ao reproduzir o vídeo:", erro);
-
-videoStage.classList.add("hidden");
-
-});
-
-loginVideo.addEventListener("ended", function () {
-
-console.log("Vídeo terminou.");
-
-videoStage.classList.add("hidden");
-
-});
-
-loginVideo.addEventListener("error", function () {
-
-console.error("Erro ao carregar o vídeo.");
-
-videoStage.classList.add("hidden");
-
-});
-
+    loginVideo.addEventListener("error", function () {
+        console.error("Erro ao carregar vídeo.");
+        videoStage.classList.add("hidden");
+    });
 }

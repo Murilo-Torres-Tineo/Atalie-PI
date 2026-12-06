@@ -111,7 +111,7 @@
                     Já possui uma conta?
                 </span>
 
-                <a href="login.html">
+                <a href="login.php">
                     Entrar
                 </a>
 

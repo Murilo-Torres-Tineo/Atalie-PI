@@ -296,7 +296,7 @@
                     em algo especial.
                 </p>
 
-                <a href="contato.html" class="btn-colecao">
+                <a href="contato.php" class="btn-colecao">
                     Entre em contato
                 </a>
 

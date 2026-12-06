@@ -1,43 +1,28 @@
-const loginForm = document.getElementById("loginForm");
+const videoStage = document.getElementById("videoStage");
+const loginVideo = document.getElementById("loginVideo");
 
-if (loginForm) {
+if (videoStage && loginVideo) {
 
-    loginForm.addEventListener("submit", function (event) {
+    videoStage.classList.remove("hidden");
 
-        event.preventDefault();
+    loginVideo.currentTime = 0;
 
-        if (!loginForm.checkValidity()) {
-            loginForm.reportValidity();
-            return;
-        }
+    loginVideo.play()
+        .then(function () {
+            console.log("Vídeo iniciado com sucesso.");
+        })
+        .catch(function (erro) {
+            console.error("Erro ao reproduzir o vídeo:", erro);
+            videoStage.classList.add("hidden");
+        });
 
-        const email = document.getElementById("email").value.trim();
-        const senha = document.getElementById("senha").value;
-
-        const usuarioSalvo = localStorage.getItem("usuario");
-
-        if (!usuarioSalvo) {
-            alert("Nenhuma conta cadastrada. Crie uma conta primeiro.");
-            return;
-        }
-
-        const usuario = JSON.parse(usuarioSalvo);
-
-        if (email !== usuario.email || senha !== usuario.senha) {
-            alert("E-mail ou senha incorretos.");
-            return;
-        }
-
-        localStorage.setItem("logado", "true");
-        localStorage.setItem("usuarioNome", usuario.nome);
-
-        localStorage.setItem("mostrarVideo", "true");
-
-        console.log("Login realizado!");
-        console.log("Vídeo será exibido no index.");
-
-        window.location.href = "home.html";
-
+    loginVideo.addEventListener("ended", function () {
+        console.log("Vídeo terminou.");
+        videoStage.classList.add("hidden");
     });
 
+    loginVideo.addEventListener("error", function () {
+        console.error("Erro ao carregar o vídeo.");
+        videoStage.classList.add("hidden");
+    });
 }
