@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine | LM Criações</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu-ham.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <img class="logo" src="https://imglink.cc/cdn/tSysD6IzB-.jpg" alt="Logo">
+
+            <p class="Texto-P">
+                Feito com carinho, pensado para você!
+            </p>
+
+            <button class="menu-hamburguer" onclick="abrirMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu">
+                <a href="index.php" class="ativo">Vitrine</a>
+                <a href="login.php" class="btn-sair">Entrar</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="box">
+
+            <div class="conteudo">
+
+                <div class="titulo">
+
+                    <span>Nossa papelaria personalizada, onde cada detalhe é cuidadosamente elaborado para
+                        refletir sua história e estilo.</span>
+
+                    <h1>
+                        Sua História,<br>Nosso Papel.
+                    </h1>
+
+                    <p>
+                        Cadernos, Agendas e Papelaria Personalizada com a Alma do Nosso Ateliê.
+                    </p>
+
+                </div>
+
+                <div class="hero-imagem">
+                    <img src="https://images.unsplash.com/photo-1568871391149-449702439177?q=80&w=1516&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Papelaria personalizada">
+                </div>
+        </section>
+
+        <h2>Um pouco dos nossos Serviços!</h2>
+
+        <div class="servicos">
+
+            <div class="card_servicos">
+                <img src="https://imglink.cc/cdn/hP9dumNWrf.jpg" alt="Encadernações" class="img_servicos">
+                <h3>Encadernações</h3>
+                <div class="overlay">Diversos modelos de espiral, wire-o e acabamentos personalizados</div>
+            </div>
+            <div class="card_servicos">
+                <img src="https://imglink.cc/cdn/GuUOpI1HMr.jpg" alt="Impressão" class="img_servicos">
+                <h3>Impressão</h3>
+                <div class="overlay">Impressões coloridas e preto e branco em alta qualidade!</div>
+            </div>
+            <div class="card_servicos">
+                <img src="https://imglink.cc/cdn/tc0ggeTQ1N.jpg" alt="Plastificação" class="img_servicos">
+                <h3>Plastificação</h3>
+                <div class="overlay">Proteção para documentos, certificados, cardápios e muito mais!</div>
+            </div>
+        </div>
+
+        <section class="box">
+
+            <div class="cont">
+
+                <article class="sect">
+
+                    <div class="icon">
+                        📞
+                    </div>
+
+                    <h3>
+                        Telefone / WhatsApp
+                    </h3>
+
+                    <p>
+                        (13) 98200-0746
+                    </p>
+
+                </article>
+
+                <article class="sect">
+
+                    <div class="icon">
+                        📱
+                    </div>
+
+                    <h3>
+                        Instagram
+                    </h3>
+
+                    <p>
+                        @atelielmcriacoes
+                    </p>
+
+                </article>
+
+                <article class="sect">
+
+                    <div class="icon">
+                        📩
+                    </div>
+
+                    <h3>
+                        E-mail
+                    </h3>
+
+                    <p>
+                        atelielmcriacoes@gmail.com
+                    </p>
+
+                </article>
+
+                <article class="sect">
+
+                    <div class="icon">
+                        🗺️
+                    </div>
+
+                    <h3>
+                        Cidade
+                    </h3>
+
+                    <p>
+                        Santos / SP
+                    </p>
+
+                </article>
+
+                <article class="sect">
+
+                    <div class="icon">
+                        🕛
+                    </div>
+
+                    <h3>
+                        Horário de Atendimento
+                    </h3>
+
+                    <p>
+                        Segunda a sexta: 08h às 21h
+                    </p>
+
+                    <p>
+                        Sábado: 09h às 19h
+                    </p>
+
+                </article>
+
+                <article class="sect">
+
+                    <div class="icon">
+                        💵
+                    </div>
+
+                    <h3>
+                        Formas de Pagamento
+                    </h3>
+
+                    <p>
+                        Pix
+                    </p>
+
+                    <p>
+                        Dinheiro
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Ateliê LM Criações – Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

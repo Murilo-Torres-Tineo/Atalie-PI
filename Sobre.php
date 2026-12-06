@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós | LM Criações</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="menu-ham.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+
+            <img class="logo" src="https://imglink.cc/cdn/tSysD6IzB-.jpg" alt="Logo">
+
+            <p class="Texto-P">
+                Feito com carinho, pensado para você!
+            </p>
+
+            <button class="menu-hamburguer" onclick="abrirMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu">
+                <a href="home.php">Home</a>
+                <a href="produtos.php">Produtos</a>
+                <a href="servicos.php">Serviços</a>
+                <a href="contato.php">Contato</a>
+                <a href="Sobre.php" class="ativo">Sobre Nós</a>
+                <a href="login.php" class="btn-sair">Sair</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="container sobre-container">
+
+            <section class="sobre-hero">
+
+                <div class="sobre-titulo">
+                    <span class="sobre-detalhe">CONHEÇA O NOSSO ATELIÊ</span>
+
+                    <h1>Ateliê LM Criações</h1>
+
+                    <h2>Papelaria Personalizada</h2>
+
+                    <p>
+                        Feito com carinho, pensado para você!
+                    </p>
+                </div>
+
+                <div class="sobre-introducao">
+
+                    <p>
+                        Bem-vindo ao Ateliê LM Criações, um espaço dedicado à arte
+                        da papelaria personalizada e aos serviços gráficos.
+                    </p>
+
+                    <p>
+                        Criamos produtos únicos com criatividade, qualidade e
+                        atenção aos detalhes, transformando ideias em materiais
+                        personalizados para empresas, festas, eventos e uso pessoal.
+                    </p>
+
+                    <p>
+                        Nossa missão é tornar cada projeto especial, oferecendo
+                        soluções criativas e personalizadas que refletem a
+                        personalidade, o estilo e os momentos importantes de nossos
+                        clientes.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="sobre-secao">
+
+                <div class="titulo-secao">
+                    <span>O QUE FAZEMOS</span>
+                    <h2>Nossos Serviços</h2>
+                    <p>
+                        Soluções personalizadas para diferentes momentos e necessidades.
+                    </p>
+                </div>
+
+                <div class="sobre-servicos">
+
+                    <div class="sobre-card">
+                        <h3>Impressões</h3>
+                        <p>
+                            Impressões coloridas e em preto e branco para documentos
+                            e materiais diversos.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Encadernação</h3>
+                        <p>
+                            Encadernação de documentos, apostilas, trabalhos e
+                            materiais personalizados.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Artes Personalizadas</h3>
+                        <p>
+                            Criação de artes exclusivas de acordo com a ideia e
+                            necessidade de cada cliente.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Cartões de Visita</h3>
+                        <p>
+                            Materiais personalizados para ajudar sua empresa a
+                            transmitir profissionalismo.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Etiquetas e Adesivos</h3>
+                        <p>
+                            Etiquetas e adesivos personalizados para produtos,
+                            presentes e eventos.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Lembrancinhas</h3>
+                        <p>
+                            Papelaria personalizada para festas, eventos e
+                            momentos especiais.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Materiais para Empresas</h3>
+                        <p>
+                            Soluções personalizadas para empresas e profissionais.
+                        </p>
+                    </div>
+
+                    <div class="sobre-card">
+                        <h3>Plastificação</h3>
+                        <p>
+                            Plastificação de documentos e materiais para maior
+                            proteção e durabilidade.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="sobre-diferencial">
+
+                <div class="diferencial-conteudo">
+
+                    <span>UM JEITO ESPECIAL DE CRIAR</span>
+
+                    <h2>Nosso Diferencial</h2>
+
+                    <p>
+                        Cada criação é feita com cuidado e dedicação, buscando
+                        entregar um acabamento bonito, profissional e personalizado
+                        para cada cliente.
+                    </p>
+
+                    <p>
+                        Acreditamos que são os pequenos detalhes que tornam cada
+                        projeto único.
+                    </p>
+
+                </div>
+
+                <div class="diferencial-frase">
+                    <span>“</span>
+                    <p>
+                        Cada detalhe conta quando a ideia é tornar algo especial.
+                    </p>
+                </div>
+
+            </section>
+
+            <section class="sobre-duplo">
+
+                <div class="sobre-bloco">
+
+                    <h2>Nosso Objetivo</h2>
+
+                    <p>
+                        Oferecer soluções criativas em papelaria, ajudando clientes
+                        a transformarem suas ideias em produtos personalizados e
+                        especiais.
+                    </p>
+
+                </div>
+
+
+                <div class="sobre-bloco">
+
+                    <h2>Identidade da Marca</h2>
+
+                    <p>
+                        Ateliê LM Criações representa criatividade, dedicação e
+                        personalização, trazendo qualidade em cada detalhe.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <section class="sobre-escolha">
+
+                <div class="titulo-secao">
+                    <span>POR QUE ESCOLHER A LM?</span>
+
+                    <h2>Por que escolher o Ateliê LM Criações?</h2>
+
+                    <p>
+                        Mais do que produtos, criamos experiências personalizadas.
+                    </p>
+                </div>
+
+
+                <div class="sobre-beneficios">
+
+                    <div class="beneficio">
+
+                        <div>
+                            <h3>Feito com Amor</h3>
+
+                            <p>
+                                Cada pedido é produzido com carinho e atenção aos
+                                mínimos detalhes.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="beneficio">
+
+                        <div>
+                            <h3>Qualidade</h3>
+
+                            <p>
+                                Materiais de excelente qualidade para garantir um
+                                acabamento bonito e profissional.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="beneficio">
+
+                        <div>
+                            <h3>Agilidade</h3>
+
+                            <p>
+                                Produção organizada para entregar seu pedido dentro
+                                do prazo combinado.
+                            </p>
+                        </div>
+                    </div>
+
+
+                    <div class="beneficio">
+
+                        <div>
+                            <h3>Atendimento</h3>
+
+                            <p>
+                                Estamos sempre disponíveis para tirar dúvidas e
+                                acompanhar seu pedido.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <section class="sobre-final">
+
+                <h2>Tem uma ideia em mente?</h2>
+
+                <p>
+                    Conte para nós o que você imaginou e vamos transformar sua ideia
+                    em algo especial.
+                </p>
+
+                <a href="contato.html" class="btn-colecao">
+                    Entre em contato
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+    ```
+
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Ateliê LM Criações – Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
