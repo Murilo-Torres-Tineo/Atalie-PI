@@ -181,7 +181,8 @@
 
     <div class="video-stage hidden" id="videoStage">
 
-        <video id="loginVideo" autoplay muted playsinline preload="auto">
+        <video id="loginVideo" autoplay muted playsinline preload="auto"
+            oncanplay="console.log('Vídeo pronto para reprodução')">
 
             <source
                 src="https://res.cloudinary.com/dpfxm4tb/video/upload/v1787179783/Animated_brand_logo_reveal_202608181915.mp4"

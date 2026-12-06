@@ -7,20 +7,13 @@ if (videoStage && loginVideo) {
 
     loginVideo.currentTime = 0;
 
-    loginVideo.play()
-        .then(function () {
-            console.log("Vídeo iniciado!");
-        })
-        .catch(function (erro) {
-            console.error("Erro ao reproduzir vídeo:", erro);
-        });
+    loginVideo.play();
 
     loginVideo.addEventListener("ended", function () {
         videoStage.classList.add("hidden");
     });
 
     loginVideo.addEventListener("error", function () {
-        console.error("Erro ao carregar vídeo.");
         videoStage.classList.add("hidden");
     });
 }
