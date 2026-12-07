@@ -27,7 +27,7 @@
 
             <div class="menu">
                 <a href="home.php">Home</a>
-                <a href="produtos.php">Produtos</a>
+                <a href="produto.php">Produtos</a>
                 <a href="servicos.php" class="ativo">Serviços</a>
                 <a href="contato.php">Contato</a>
                 <a href="Sobre.php">Sobre Nós</a>

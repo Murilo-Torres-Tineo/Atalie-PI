@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="produtos.css">
+    <link rel="stylesheet" href="style.css">
     <script src="menu-ham.js"></script>
     <title>Produtos | LM Criações</title>
 </head>
@@ -28,7 +28,7 @@
 
             <div class="menu">
                 <a href="home.php">Home</a>
-                <a href="produtos.php" class="ativo">Produtos</a>
+                <a href="produto.php" class="ativo">Produtos</a>
                 <a href="servicos.php">Serviços</a>
                 <a href="contato.php">Contato</a>
                 <a href="Sobre.php">Sobre Nós</a>
@@ -123,7 +123,7 @@
 
                             <div class="produto-card">
 
-                                <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos" width="100%">
+                                <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos">
 
                                 <h3>Adesivos</h3>
 
@@ -141,6 +141,10 @@
                     </section>
 
                 </div>
+
+            </div>
+
+        </section>
 
     </main>
 

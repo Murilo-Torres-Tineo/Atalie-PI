@@ -1,19 +1,31 @@
 const videoStage = document.getElementById("videoStage");
 const loginVideo = document.getElementById("loginVideo");
 
+const videoJaExibido = sessionStorage.getItem("videoInicialExibido");
+
 if (videoStage && loginVideo) {
 
-    videoStage.classList.remove("hidden");
+    if (!videoJaExibido) {
 
-    loginVideo.currentTime = 0;
+        sessionStorage.setItem("videoInicialExibido", "true");
 
-    loginVideo.play();
+        videoStage.classList.remove("hidden");
 
-    loginVideo.addEventListener("ended", function () {
+        loginVideo.currentTime = 0;
+
+        loginVideo.play();
+
+        loginVideo.addEventListener("ended", function () {
+            videoStage.classList.add("hidden");
+        });
+
+        loginVideo.addEventListener("error", function () {
+            videoStage.classList.add("hidden");
+        });
+
+    } else {
+
         videoStage.classList.add("hidden");
-    });
 
-    loginVideo.addEventListener("error", function () {
-        videoStage.classList.add("hidden");
-    });
+    }
 }
