@@ -12,7 +12,8 @@
 <body class="perfil-page">
     <header class="perfil-sidebar">
         <nav>
-            <a href="index.php" aria-label="Voltar à vitrine"><img class="logo" src="https://imglink.cc/cdn/tSysD6IzB-.jpg" alt="Logo Ateliê LM Criações"></a>
+            <a href="index.php" aria-label="Voltar à vitrine"><img class="logo"
+                    src="https://imglink.cc/cdn/tSysD6IzB-.jpg" alt="Logo Ateliê LM Criações"></a>
             <p class="Texto-P">Feito com carinho, pensado para você!</p>
             <div class="menu">
                 <a href="index.php"><i class="bi bi-house"></i> Vitrine</a>
@@ -61,7 +62,12 @@
                         <label>Telefone / WhatsApp<input id="profilePhone" type="tel" maxlength="20"></label>
                         <div class="perfil-subtitle">Endereço</div>
                         <div class="perfil-fields-2">
-                            <label>CEP<div class="perfil-cep-control"><input id="profileCep" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="9" placeholder="00000-000"><button type="button" id="buscarCep" class="perfil-cep-button">Buscar</button></div><small id="cepFeedback" class="perfil-cep-feedback" aria-live="polite">Digite o CEP para preencher o endereço automaticamente.</small></label>
+                            <label>CEP<div class="perfil-cep-control"><input id="profileCep" type="text"
+                                        inputmode="numeric" autocomplete="postal-code" maxlength="9"
+                                        placeholder="00000-000"><button type="button" id="buscarCep"
+                                        class="perfil-cep-button">Buscar</button></div><small id="cepFeedback"
+                                    class="perfil-cep-feedback" aria-live="polite">Digite o CEP para preencher o
+                                    endereço automaticamente.</small></label>
                             <label>Estado (UF)<input id="profileUf" type="text" maxlength="2"></label>
                         </div>
                         <label>Logradouro<input id="profileStreet" type="text" maxlength="100"></label>
@@ -73,7 +79,8 @@
                             <label>Bairro<input id="profileDistrict" type="text" maxlength="80"></label>
                             <label>Cidade<input id="profileCity" type="text" maxlength="80"></label>
                         </div>
-                        <button class="perfil-button" type="submit"><i class="bi bi-check2"></i> Salvar alterações</button>
+                        <button class="perfil-button" type="submit"><i class="bi bi-check2"></i> Salvar
+                            alterações</button>
                     </form>
                 </section>
 
@@ -88,9 +95,12 @@
                             </div>
                         </div>
                         <form id="passwordForm" class="perfil-form">
-                            <label>Senha atual<input id="currentPassword" type="password" required autocomplete="current-password"></label>
-                            <label>Nova senha<input id="newPassword" type="password" required minlength="6" autocomplete="new-password"></label>
-                            <label>Confirmar nova senha<input id="confirmPassword" type="password" required minlength="6" autocomplete="new-password"></label>
+                            <label>Senha atual<input id="currentPassword" type="password" required
+                                    autocomplete="current-password"></label>
+                            <label>Nova senha<input id="newPassword" type="password" required minlength="6"
+                                    autocomplete="new-password"></label>
+                            <label>Confirmar nova senha<input id="confirmPassword" type="password" required
+                                    minlength="6" autocomplete="new-password"></label>
                             <button class="perfil-button perfil-button-outline" type="submit">Alterar senha</button>
                         </form>
                     </section>
@@ -105,12 +115,17 @@
                             </div>
                         </div>
                         <div class="perfil-shortcuts">
-                            <a href="admin.php"><i class="bi bi-clipboard-data"></i><span>Pedidos e orçamentos</span><i class="bi bi-arrow-up-right"></i></a>
-                            <a href="produto.php"><i class="bi bi-bag"></i><span>Visualizar produtos</span><i class="bi bi-arrow-up-right"></i></a>
-                            <a href="servicos.php"><i class="bi bi-stars"></i><span>Visualizar serviços</span><i class="bi bi-arrow-up-right"></i></a>
-                            <a href="contato.php"><i class="bi bi-chat-dots"></i><span>Contato</span><i class="bi bi-arrow-up-right"></i></a>
+                            <a href="admin.php"><i class="bi bi-clipboard-data"></i><span>Pedidos e orçamentos</span><i
+                                    class="bi bi-arrow-up-right"></i></a>
+                            <a href="produto.php"><i class="bi bi-bag"></i><span>Visualizar produtos</span><i
+                                    class="bi bi-arrow-up-right"></i></a>
+                            <a href="servicos.php"><i class="bi bi-stars"></i><span>Visualizar serviços</span><i
+                                    class="bi bi-arrow-up-right"></i></a>
+                            <a href="contato.php"><i class="bi bi-chat-dots"></i><span>Contato</span><i
+                                    class="bi bi-arrow-up-right"></i></a>
                         </div>
-                        <p class="perfil-note">Área demonstrativa: os registros são lidos do armazenamento local deste navegador.</p>
+                        <p class="perfil-note">Área demonstrativa: os registros são lidos do armazenamento local deste
+                            navegador.</p>
                     </section>
                 </div>
 
@@ -123,7 +138,9 @@
                             </div>
                         </div>
                     </div>
-                    <div id="ordersList" class="perfil-empty"><i class="bi bi-bag-x"></i><strong>Nenhum pedido por enquanto</strong><span>Quando houver pedidos associados à sua conta, eles aparecerão aqui.</span></div>
+                    <div id="ordersList" class="perfil-empty"><i class="bi bi-bag-x"></i><strong>Nenhum pedido por
+                            enquanto</strong><span>Quando houver pedidos associados à sua conta, eles aparecerão
+                            aqui.</span></div>
                 </section>
 
                 <section class="perfil-card">
@@ -135,10 +152,14 @@
                             </div>
                         </div>
                     </div>
-                    <div id="quotesList" class="perfil-empty"><i class="bi bi-clipboard2-check"></i><strong>Nenhum orçamento por enquanto</strong><span>Suas solicitações de orçamento serão exibidas nesta área.</span></div>
+                    <div id="quotesList" class="perfil-empty"><i class="bi bi-clipboard2-check"></i><strong>Nenhum
+                            orçamento por enquanto</strong><span>Suas solicitações de orçamento serão exibidas nesta
+                            área.</span></div>
                 </section>
             </div>
-            <p class="perfil-demo-note"><i class="bi bi-info-circle"></i> Modo demonstrativo: os dados desta tela ficam salvos somente neste navegador. Ainda não há sincronização entre dispositivos nem autenticação segura no servidor.</p>
+            <p class="perfil-demo-note"><i class="bi bi-info-circle"></i> Modo demonstrativo: os dados desta tela ficam
+                salvos somente neste navegador. Ainda não há sincronização entre dispositivos nem autenticação segura no
+                servidor.</p>
         </div>
     </main>
     <script src="perfil.js"></script>

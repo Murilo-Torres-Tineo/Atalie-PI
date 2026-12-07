@@ -16,7 +16,7 @@
     .video-stage {
         position: fixed;
         inset: 0;
-
+z
         width: 100vw;
         height: 100vh;
 
@@ -64,8 +64,8 @@
                 <a href="servicos.php">Serviços</a>
                 <a href="contato.php">Contato</a>
                 <a href="Sobre.php">Sobre Nós</a>
-                <a href="perfil.php"><i class="bi bi-person-circle"></i>Meu perfil</a>
-                <a href="admin.php"><i class="bi bi-clipboard-data"></i>Administração</a>
+                <a href="perfil.php"><i class="bi bi-person-circle"></i> Meu perfil</a>
+                <a href="admin.php"><i class="bi bi-clipboard-data"></i> Administração</a>
                 <a href="login.php" class="btn-sair">Sair & Login</a>
             </div>
 
