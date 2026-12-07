@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -71,7 +71,7 @@
                 <div class="card_servicos">
                     <img src="https://imglink.cc/cdn/J7o5OOO7C5.jpg" alt="Capas Personalizadas" class="img_servicos">
                     <h3>Capas Personalizadas</h3>
-                    <div class="overlay">Capas exclusivasa para apostilas, agendas, planners, binders e cadernos!
+                    <div class="overlay">Capas exclusivas para apostilas, agendas, planners, binders e cadernos!
                     </div>
                 </div>
                 <div class="card_servicos">

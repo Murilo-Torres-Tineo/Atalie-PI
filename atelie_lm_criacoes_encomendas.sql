@@ -352,7 +352,7 @@ CREATE TABLE avaliacao (
 -- ---------------------------------------------------------
 CREATE TABLE conversa_ia (
     id_conversa INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
-    id_usuario INT UNSIGNED NOT NULL,
+    id_usuario INT UNSIGNED ,
     data_inicio DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
     assunto VARCHAR(150),
 
@@ -395,7 +395,7 @@ INSERT IGNORE INTO categoria (nome_categoria, descricao_categoria) VALUES
 -- conforme o catálogo real do Ateliê LM Criações.
 INSERT INTO produto
 (nome, preco, descricao, id_categoria, controla_estoque, estoque, permite_personalizacao)
-SELECT 'Caderno personalizado', 35.00,
+SELECT 'Caderno personalizado', 50.00,
        'Caderno com capa personalizada sob encomenda',
        id_categoria, FALSE, 0, TRUE
 FROM categoria

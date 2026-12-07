@@ -44,7 +44,7 @@ if (cadastroForm) {
 
         alert("Cadastro realizado com sucesso! Faça login para acessar o site.");
 
-        window.location.href = "login.html";
+        window.location.href = "login.php";
 
     });
 
