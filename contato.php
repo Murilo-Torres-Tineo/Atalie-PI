@@ -35,7 +35,7 @@
                 <a href="servicos.php">Serviços</a>
                 <a href="contato.php" class="ativo">Contato</a>
                 <a href="Sobre.php">Sobre Nós</a>
-                <a href="login.php" class="btn-sair">Sair</a>
+                <a href="login.php" class="btn-sair">Sair & Login</a>
             </div>
 
         </nav>
@@ -178,12 +178,12 @@
     </main>
 
     <footer>
-
-        <p>
-            &copy; 2026 Ateliê LM Criações
-            — Todos os direitos reservados.
-        </p>
-
+        <div class="container">
+            <p>
+                &copy; 2026 Ateliê LM Criações
+                — Todos os direitos reservados.
+            </p>
+        </div>
     </footer>
 
 </body>

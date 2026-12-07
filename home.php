@@ -61,7 +61,7 @@
                 <a href="servicos.php">Serviços</a>
                 <a href="contato.php">Contato</a>
                 <a href="Sobre.php">Sobre Nós</a>
-                <a href="login.php" class="btn-sair">Sair</a>
+                <a href="login.php" class="btn-sair">Sair & Login</a>
             </div>
 
         </nav>
