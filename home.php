@@ -6,6 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home | LM Criações</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="IA/css/chat.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
     <script src="menu-ham.js"></script>
 </head>
 
@@ -180,6 +183,7 @@
             <p>© 2026 Ateliê LM Criações – Todos os direitos reservados.</p>
         </div>
     </footer>
+    <?php include 'IA/includes/chat.php'; ?>
 
     <div class="video-stage hidden" id="videoStage">
 
@@ -198,6 +202,7 @@
 
     <script src="https://player.vimeo.com/api/player.js"></script>
     <script src="video-index.js"></script>
+    <script src="IA/js/chat.js"></script>
 
 </body>
 

@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="IA/css/chat.css">
     <script src="menu-ham.js"></script>
     <title>Produtos | LM Criações</title>
 </head>
@@ -93,11 +94,26 @@
                                             width="100%">
                                         <h3>Quantidade e preço</h3>
                                         <dl class="lista-precos">
-                                            <div><dt>50 unidades</dt><dd>R$ 30,00</dd></div>
-                                            <div><dt>100 unidades</dt><dd>R$ 45,00</dd></div>
-                                            <div><dt>150 unidades</dt><dd>R$ 60,00</dd></div>
-                                            <div><dt>200 unidades</dt><dd>R$ 75,00</dd></div>
-                                            <div><dt>500 unidades</dt><dd>R$ 150,00</dd></div>
+                                            <div>
+                                                <dt>50 unidades</dt>
+                                                <dd>R$ 30,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>100 unidades</dt>
+                                                <dd>R$ 45,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>150 unidades</dt>
+                                                <dd>R$ 60,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>200 unidades</dt>
+                                                <dd>R$ 75,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>500 unidades</dt>
+                                                <dd>R$ 150,00</dd>
+                                            </div>
                                         </dl>
                                         <button>Solicitar orçamento</button>
                                     </div>
@@ -111,12 +127,30 @@
                                         <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos">
                                         <h3>Quantidade e preço</h3>
                                         <dl class="lista-precos">
-                                            <div><dt>10 unidades</dt><dd>R$ 5,00</dd></div>
-                                            <div><dt>20 unidades</dt><dd>R$ 8,00</dd></div>
-                                            <div><dt>30 unidades</dt><dd>R$ 12,00</dd></div>
-                                            <div><dt>50 unidades</dt><dd>R$ 18,00</dd></div>
-                                            <div><dt>100 unidades</dt><dd>R$ 30,00</dd></div>
-                                            <div><dt>200 unidades</dt><dd>R$ 50,00</dd></div>
+                                            <div>
+                                                <dt>10 unidades</dt>
+                                                <dd>R$ 5,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>20 unidades</dt>
+                                                <dd>R$ 8,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>30 unidades</dt>
+                                                <dd>R$ 12,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>50 unidades</dt>
+                                                <dd>R$ 18,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>100 unidades</dt>
+                                                <dd>R$ 30,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>200 unidades</dt>
+                                                <dd>R$ 50,00</dd>
+                                            </div>
                                         </dl>
                                         <button>Solicitar orçamento</button>
                                     </div>
@@ -131,12 +165,30 @@
                                             width="100%">
                                         <h3>Quantidade e preço</h3>
                                         <dl class="lista-precos">
-                                            <div><dt>10 unidades</dt><dd>R$ 8,00</dd></div>
-                                            <div><dt>20 unidades</dt><dd>R$ 12,00</dd></div>
-                                            <div><dt>30 unidades</dt><dd>R$ 16,00</dd></div>
-                                            <div><dt>50 unidades</dt><dd>R$ 25,00</dd></div>
-                                            <div><dt>100 unidades</dt><dd>R$ 40,00</dd></div>
-                                            <div><dt>200 unidades</dt><dd>R$ 70,00</dd></div>
+                                            <div>
+                                                <dt>10 unidades</dt>
+                                                <dd>R$ 8,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>20 unidades</dt>
+                                                <dd>R$ 12,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>30 unidades</dt>
+                                                <dd>R$ 16,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>50 unidades</dt>
+                                                <dd>R$ 25,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>100 unidades</dt>
+                                                <dd>R$ 40,00</dd>
+                                            </div>
+                                            <div>
+                                                <dt>200 unidades</dt>
+                                                <dd>R$ 70,00</dd>
+                                            </div>
                                         </dl>
                                         <button>Solicitar orçamento</button>
                                     </div>
@@ -160,6 +212,10 @@
             <p>© 2026 LM Criações - Todos os direitos reservados.</p>
         </div>
     </footer>
+
+    <?php include 'IA/includes/chat.php'; ?>
+
+    <script src="IA/js/chat.js"></script>
 
 </body>
 

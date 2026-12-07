@@ -44,7 +44,10 @@ if (cadastroForm) {
 
         alert("Cadastro realizado com sucesso! Faça login para acessar o site.");
 
-        window.location.href = "login.php";
+        console.log("Redirecionando para:", window.location.href);
+        console.log("Destino:", new URL("login.php", window.location.href).href);
+
+        window.location.href = new URL("login.php", window.location.href).href;
 
     });
 

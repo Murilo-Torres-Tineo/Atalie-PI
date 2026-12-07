@@ -1,0 +1,350 @@
+:root {
+    --bg-principal: #F3EAF4;
+    --cabecalho: #4D1F62;
+    --roxo-texto: #32154A;
+    --cards: #CFAEDC;
+    --branco: #FFFFFF;
+    --botao: #C8A35A;
+    --botao-hover: #B38E47;
+    --textinho: #4A4A4A;
+    --borda: #E8D7EC;
+    --sombra: rgba(77, 31, 98, .12);
+    --transition: .3s ease;
+}
+
+/* ==============================
+   CHAT WIDGET
+============================== */
+
+.chat-widget {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9998;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ==============================
+   BOTÃO FLUTUANTE
+============================== */
+
+.chat-toggle {
+    width: 62px;
+    height: 62px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+
+    background: var(--cabecalho);
+    color: var(--branco);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+    line-height: 1;
+
+    cursor: pointer;
+    box-shadow: 0 5px 18px rgba(50, 21, 74, 0.3);
+    transition: var(--transition);
+}
+
+.chat-toggle i {
+    display: block;
+    line-height: 1;
+    font-style: normal;
+}
+
+/* ==============================
+   JANELA DO CHAT
+============================== */
+
+.chat-window {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 370px;
+    height: 520px;
+    background: var(--branco);
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(50, 21, 74, 0.2);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* ==============================
+   CABEÇALHO
+============================== */
+
+.chat-header {
+    background: var(--cabecalho);
+    color: var(--branco);
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.chat-header-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chat-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--botao);
+    color: var(--branco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+.chat-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin: 0;
+    color: #FFFFFF;
+}
+
+.chat-header span {
+    font-size: 11px;
+    opacity: 0.9;
+    color: #F3EAF4;
+}
+
+.chat-header-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.chat-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.chat-header-actions button {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--branco);
+
+    font-size: 17px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.chat-header-actions button:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: var(--branco);
+}
+
+.chat-header-actions i {
+    display: block;
+    line-height: 1;
+}
+
+.chat-header-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.chat-header-info > div:last-child {
+    min-width: 0;
+}
+
+.chat-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    margin: 0;
+    color: var(--branco);
+    white-space: nowrap;
+}
+
+/* ==============================
+   ÁREA DE MENSAGENS
+============================== */
+
+.chat-messages {
+    flex: 1;
+    padding: 18px;
+    background: var(--bg-principal);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.chat-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    max-width: 90%;
+}
+
+.chat-message.ai {
+    align-self: flex-start;
+}
+
+.chat-message.user {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.message-avatar {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 50%;
+    background: var(--cabecalho);
+    color: var(--branco);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.message-content {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--branco);
+    color: var(--roxo-texto);
+    box-shadow: 0 2px 6px var(--sombra);
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.chat-message.user .message-content {
+    background: var(--cabecalho);
+    color: var(--branco);
+}
+
+.message-content p {
+    margin: 0 0 8px;
+}
+
+.message-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==============================
+   CAMPO DE ENVIO
+============================== */
+
+.chat-input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    background: var(--branco);
+    border-top: 1px solid var(--borda);
+}
+
+.chat-input-area input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid var(--borda);
+    border-radius: 25px;
+    padding: 11px 15px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    transition: var(--transition);
+}
+
+.chat-input-area input:focus {
+    border-color: var(--cabecalho);
+}
+
+.chat-input-area button {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    border: none;
+    border-radius: 50%;
+    background: var(--botao);
+    color: var(--branco);
+
+    font-size: 17px;
+    line-height: 1;
+
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.chat-input-area button:hover {
+    background: var(--botao-hover);
+    transform: scale(1.05);
+}
+
+.chat-input-area button i {
+    display: block;
+    line-height: 1;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.chat-footer {
+    padding: 9px;
+    text-align: center;
+    background: var(--branco);
+    color: var(--textinho);
+    font-size: 10px;
+    border-top: 1px solid var(--borda);
+}
+
+/* ==============================
+   RESPONSIVIDADE
+============================== */
+
+@media (max-width: 480px) {
+
+    .chat-widget {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .chat-window {
+        position: fixed;
+        width: auto;
+        height: min(520px, calc(100dvh - 100px));
+        left: 15px;
+        right: 15px;
+        bottom: 90px;
+    }
+
+    .chat-toggle {
+        width: 56px;
+        height: 56px;
+    }
+
+}

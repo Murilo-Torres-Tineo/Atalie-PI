@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="IA/css/chat.css">
     <script src="menu-ham.js"></script>
     <title>Nossos Serviços!</title>
 </head>
@@ -117,40 +118,88 @@
                 <div class="categoria-precos">
                     <h3>Encadernação</h3>
                     <dl class="lista-precos">
-                        <div><dt>30 folhas</dt><dd>R$ 45,00</dd></div>
-                        <div><dt>50 folhas</dt><dd>R$ 55,00</dd></div>
-                        <div><dt>100 folhas</dt><dd>R$ 75,00 a R$ 85,00</dd></div>
-                        <div><dt>Capa personalizada (30 folhas)</dt><dd>R$ 60,00</dd></div>
-                        <div><dt>Capa personalizada (50 folhas)</dt><dd>R$ 65,00 a R$ 70,00</dd></div>
-                        <div><dt>Capa personalizada (100 folhas)</dt><dd>R$ 85,00 a R$ 100,00</dd></div>
+                        <div>
+                            <dt>30 folhas</dt>
+                            <dd>R$ 45,00</dd>
+                        </div>
+                        <div>
+                            <dt>50 folhas</dt>
+                            <dd>R$ 55,00</dd>
+                        </div>
+                        <div>
+                            <dt>100 folhas</dt>
+                            <dd>R$ 75,00 a R$ 85,00</dd>
+                        </div>
+                        <div>
+                            <dt>Capa personalizada (30 folhas)</dt>
+                            <dd>R$ 60,00</dd>
+                        </div>
+                        <div>
+                            <dt>Capa personalizada (50 folhas)</dt>
+                            <dd>R$ 65,00 a R$ 70,00</dd>
+                        </div>
+                        <div>
+                            <dt>Capa personalizada (100 folhas)</dt>
+                            <dd>R$ 85,00 a R$ 100,00</dd>
+                        </div>
                     </dl>
                 </div>
 
                 <div class="categoria-precos">
                     <h3>Impressões</h3>
                     <dl class="lista-precos">
-                        <div><dt>Preto e branco A4</dt><dd>R$ 0,80</dd></div>
-                        <div><dt>Colorida A4</dt><dd>R$ 2,00</dd></div>
-                        <div><dt>Foto 10x15</dt><dd>R$ 4,50</dd></div>
+                        <div>
+                            <dt>Preto e branco A4</dt>
+                            <dd>R$ 0,80</dd>
+                        </div>
+                        <div>
+                            <dt>Colorida A4</dt>
+                            <dd>R$ 2,00</dd>
+                        </div>
+                        <div>
+                            <dt>Foto 10x15</dt>
+                            <dd>R$ 4,50</dd>
+                        </div>
                     </dl>
                 </div>
 
                 <div class="categoria-precos">
                     <h3>Plastificação</h3>
                     <dl class="lista-precos">
-                        <div><dt>A6</dt><dd>R$ 2,00</dd></div>
-                        <div><dt>A5</dt><dd>R$ 3,00</dd></div>
-                        <div><dt>A4</dt><dd>R$ 5,00</dd></div>
+                        <div>
+                            <dt>A6</dt>
+                            <dd>R$ 2,00</dd>
+                        </div>
+                        <div>
+                            <dt>A5</dt>
+                            <dd>R$ 3,00</dd>
+                        </div>
+                        <div>
+                            <dt>A4</dt>
+                            <dd>R$ 5,00</dd>
+                        </div>
                     </dl>
                 </div>
 
                 <div class="categoria-precos">
                     <h3>Outros produtos</h3>
                     <dl class="lista-precos">
-                        <div><dt>Capa personalizada avulsa</dt><dd>R$ 15,00</dd></div>
-                        <div><dt>Folha personalizada</dt><dd>R$ 3,50</dd></div>
-                        <div><dt>Caixinha personalizada pequena</dt><dd>R$ 10,00</dd></div>
-                        <div><dt>Marcador de página</dt><dd>R$ 5,00</dd></div>
+                        <div>
+                            <dt>Capa personalizada avulsa</dt>
+                            <dd>R$ 15,00</dd>
+                        </div>
+                        <div>
+                            <dt>Folha personalizada</dt>
+                            <dd>R$ 3,50</dd>
+                        </div>
+                        <div>
+                            <dt>Caixinha personalizada pequena</dt>
+                            <dd>R$ 10,00</dd>
+                        </div>
+                        <div>
+                            <dt>Marcador de página</dt>
+                            <dd>R$ 5,00</dd>
+                        </div>
                     </dl>
                 </div>
 
@@ -166,6 +215,10 @@
             <p>© 2026 Ateliê LM Criações – Todos os direitos reservados.</p>
         </div>
     </footer>
+
+    <?php include 'IA/includes/chat.php'; ?>
+
+    <script src="IA/js/chat.js"></script>
 </body>
 
 </html>

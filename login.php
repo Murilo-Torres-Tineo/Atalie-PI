@@ -78,8 +78,8 @@
 
                 <br>
 
-                <a href="index.php">
-                    Voltar para a Vitrine
+                <a href="home.php">
+                    Voltar para a Home
                 </a>
 
             </div>
