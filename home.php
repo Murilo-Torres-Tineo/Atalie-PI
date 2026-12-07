@@ -16,7 +16,6 @@
     .video-stage {
         position: fixed;
         inset: 0;
-z
         width: 100vw;
         height: 100vh;
 

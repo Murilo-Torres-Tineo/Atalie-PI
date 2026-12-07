@@ -89,8 +89,8 @@
     </div>
 
     <script src="https://player.vimeo.com/api/player.js"></script>
-
     <script src="video-teste.js"></script>
+    <script src="login.js"></script>
 
 </body>
 
