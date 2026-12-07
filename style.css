@@ -763,6 +763,147 @@ button:hover {
     transform: translateY(-2px);
 }
 
+.precos-produtos,
+.precos-servicos {
+    display: grid;
+    gap: 25px;
+}
+
+.precos-produtos {
+    margin-top: 10px;
+}
+
+.categoria-precos {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    box-shadow: 0 10px 20px var(--sombra);
+    padding: 25px;
+}
+
+.categoria-precos h2,
+.categoria-precos h3,
+.precos-servicos h2 {
+    margin-bottom: 18px;
+}
+
+.categoria-precos h2 {
+    font-size: 1.8rem;
+}
+
+.categoria-precos h3 {
+    font-size: 1.45rem;
+}
+
+.lista-precos {
+    margin: 0 25px 20px;
+    flex-grow: 1;
+}
+
+.lista-precos div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 15px;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--borda);
+}
+
+.lista-precos div:last-child {
+    border-bottom: none;
+}
+
+.lista-precos dt,
+.lista-precos dd {
+    margin: 0;
+    font-size: .9rem;
+}
+
+.lista-precos dd {
+    color: var(--roxo-texto);
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.produto-precos {
+    margin: 0 25px 20px;
+    min-height: 42px;
+    color: var(--roxo-texto);
+    font-weight: 700;
+}
+
+.precos-servicos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 45px 0 20px;
+}
+
+.precos-servicos > h2,
+.precos-servicos > .botao-orcamento {
+    grid-column: 1 / -1;
+}
+
+.precos-servicos > h2 {
+    text-align: center;
+}
+
+.botao-orcamento {
+    justify-self: center;
+}
+
+.precos-servicos .lista-precos {
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .box-servicos {
+        margin-left: 0;
+        padding: 25px 4%;
+    }
+
+    .precos-servicos {
+        grid-template-columns: 1fr;
+    }
+
+    .precos-servicos > h2,
+    .precos-servicos > .botao-orcamento {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 500px) {
+    .categoria-precos {
+        padding: 20px 16px;
+    }
+
+    .lista-precos {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .lista-precos div {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .lista-precos dd {
+        text-align: left;
+        white-space: normal;
+    }
+
+    .produto-card h3,
+    .produto-precos {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    .produto-card button {
+        margin-left: 20px;
+        margin-right: 20px;
+        width: calc(100% - 40px);
+    }
+}
+
 
 .Texto-P {
     color: var(--branco);

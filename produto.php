@@ -58,83 +58,90 @@
 
                     <section>
 
-                        <div class="produto-cards">
+                        <div class="precos-produtos">
 
-                            <div class="produto-card">
+                            <section class="categoria-precos">
+                                <h2>Agendas e cadernos</h2>
+                                <div class="produto-cards">
+                                    <div class="produto-card">
+                                        <img src="https://imglink.cc/cdn/ETvs1ROM7H.jpg" alt="Agenda Personalizada"
+                                            width="100%">
+                                        <h3>Agenda personalizada</h3>
+                                        <div class="produto-precos">
+                                            <span>R$ 65,00 a R$ 85,00</span>
+                                        </div>
+                                        <button>Solicitar orçamento</button>
+                                    </div>
 
-                                <img src="https://imglink.cc/cdn/ETvs1ROM7H.jpg" alt="Agenda Personalizada"
-                                    width="100%">
+                                    <div class="produto-card">
+                                        <img src="https://imglink.cc/cdn/Ng81HgTB0t.jpg" alt="Caderno Personalizado"
+                                            width="100%">
+                                        <h3>Caderno personalizado</h3>
+                                        <div class="produto-precos">
+                                            <span>R$ 50,00</span>
+                                        </div>
+                                        <button>Solicitar orçamento</button>
+                                    </div>
+                                </div>
+                            </section>
 
-                                <h3>Agenda Personalizada</h3>
+                            <section class="categoria-precos">
+                                <h2>Cartões de visita</h2>
+                                <div class="produto-cards">
+                                    <div class="produto-card">
+                                        <img src="https://imglink.cc/cdn/H7eJQHuhPZ.jpg" alt="Cartão de Visita"
+                                            width="100%">
+                                        <h3>Quantidade e preço</h3>
+                                        <dl class="lista-precos">
+                                            <div><dt>50 unidades</dt><dd>R$ 30,00</dd></div>
+                                            <div><dt>100 unidades</dt><dd>R$ 45,00</dd></div>
+                                            <div><dt>150 unidades</dt><dd>R$ 60,00</dd></div>
+                                            <div><dt>200 unidades</dt><dd>R$ 75,00</dd></div>
+                                            <div><dt>500 unidades</dt><dd>R$ 150,00</dd></div>
+                                        </dl>
+                                        <button>Solicitar orçamento</button>
+                                    </div>
+                                </div>
+                            </section>
 
-                                <p>
-                                    Agenda personalizada para estudos,
-                                    trabalho ou uso diário.
-                                </p>
+                            <section class="categoria-precos">
+                                <h2>Adesivos</h2>
+                                <div class="produto-cards">
+                                    <div class="produto-card">
+                                        <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos">
+                                        <h3>Quantidade e preço</h3>
+                                        <dl class="lista-precos">
+                                            <div><dt>10 unidades</dt><dd>R$ 5,00</dd></div>
+                                            <div><dt>20 unidades</dt><dd>R$ 8,00</dd></div>
+                                            <div><dt>30 unidades</dt><dd>R$ 12,00</dd></div>
+                                            <div><dt>50 unidades</dt><dd>R$ 18,00</dd></div>
+                                            <div><dt>100 unidades</dt><dd>R$ 30,00</dd></div>
+                                            <div><dt>200 unidades</dt><dd>R$ 50,00</dd></div>
+                                        </dl>
+                                        <button>Solicitar orçamento</button>
+                                    </div>
+                                </div>
+                            </section>
 
-                                <button>Solicitar orçamento</button>
-
-                            </div>
-
-                            <div class="produto-card">
-
-                                <img src="https://imglink.cc/cdn/Ng81HgTB0t.jpg" alt="Caderno Personalizado"
-                                    width="100%">
-
-                                <h3>Caderno Personalizado</h3>
-
-                                <p>
-                                    Cadernos exclusivos feitos sob medida.
-                                </p>
-
-                                <button>Solicitar orçamento</button>
-
-                            </div>
-
-                            <div class="produto-card">
-
-                                <img src="https://imglink.cc/cdn/H7eJQHuhPZ.jpg" alt="Cartão de Visita" width="100%">
-
-                                <h3>Cartão de Visita</h3>
-
-                                <p>
-                                    Cartões personalizados para empresas
-                                    e profissionais.
-                                </p>
-
-                                <button>Solicitar orçamento</button>
-
-                            </div>
-
-                            <div class="produto-card">
-
-                                <img src="https://imglink.cc/cdn/UJJRasBiXv.jpg" alt="Tags Personalizadas" width="100%">
-
-                                <h3>Tags Personalizadas</h3>
-
-                                <p>
-                                    Tags para presentes, embalagens
-                                    e lembranças.
-                                </p>
-
-                                <button>Solicitar orçamento</button>
-
-                            </div>
-
-                            <div class="produto-card">
-
-                                <img src="https://imglink.cc/cdn/RzVdtvscqN.jpg" alt="Adesivos">
-
-                                <h3>Adesivos</h3>
-
-                                <p>
-                                    Adesivos personalizados em diversos
-                                    formatos.
-                                </p>
-
-                                <button>Solicitar orçamento</button>
-
-                            </div>
+                            <section class="categoria-precos">
+                                <h2>Tags</h2>
+                                <div class="produto-cards">
+                                    <div class="produto-card">
+                                        <img src="https://imglink.cc/cdn/UJJRasBiXv.jpg" alt="Tags Personalizadas"
+                                            width="100%">
+                                        <h3>Quantidade e preço</h3>
+                                        <dl class="lista-precos">
+                                            <div><dt>10 unidades</dt><dd>R$ 8,00</dd></div>
+                                            <div><dt>20 unidades</dt><dd>R$ 12,00</dd></div>
+                                            <div><dt>30 unidades</dt><dd>R$ 16,00</dd></div>
+                                            <div><dt>50 unidades</dt><dd>R$ 25,00</dd></div>
+                                            <div><dt>100 unidades</dt><dd>R$ 40,00</dd></div>
+                                            <div><dt>200 unidades</dt><dd>R$ 70,00</dd></div>
+                                        </dl>
+                                        <button>Solicitar orçamento</button>
+                                    </div>
+                                </div>
+                            </section>
 
                         </div>
 
